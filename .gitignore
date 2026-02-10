@@ -1,0 +1,52 @@
+# --- Java ---
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.zip
+*.tar.gz
+*.rar
+
+# --- Maven ---
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# --- Gradle ---
+.gradle
+/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# --- IDEs (IntelliJ, Eclipse, VS Code) ---
+.idea/
+*.iml
+*.iws
+.project
+.classpath
+.settings/
+.factorypath
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# --- Logs & Temp Files ---
+*.log
+logs/
+temp/
+tmp/
+# WildFly/JBoss specific logs
+standalone/log/
+standalone/data/
+standalone/tmp/
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db

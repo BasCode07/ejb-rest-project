@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence version="3.0" xmlns="https://jakarta.ee/xml/ns/persistence" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://jakarta.ee/xml/ns/persistence https://jakarta.ee/xml/ns/persistence/persistence_3_0.xsd">
+  <!-- Define Persistence Unit -->
+  <persistence-unit name="AccountPU" transaction-type="JTA">
+    <!-- Datasource reference -->
+    <jta-data-source>java:/AccountDS</jta-data-source>
+    
+    <!-- Entity registration -->
+    <class>com.bascode.entity.Account</class>
+    <class>com.bascode.entity.Role</class>
+
+    <properties>
+      <!-- Use the native Hibernate property to support "update" -->
+      <property name="hibernate.hbm2ddl.auto" value="create-drop"/>
+      <!-- Optional: Show SQL in console to verify table creation -->
+      <property name="hibernate.show_sql" value="true"/>
+      <property name="hibernate.format_sql" value="true"/>
+      <property name="hibernate.use_sql_comments" value="true"/>
+        <property name="wildfly.jpa.twophasebootstrap" value="false" />
+    </properties>
+  </persistence-unit>
+</persistence>
